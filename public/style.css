@@ -1,3 +1,55 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
 body {
     background: #70ab92;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+main {
+    padding: 0.5rem;
+    width: 40rem;
+    max-width: 100%;
+    margin: 0 auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 0.5rem;
+}
+
+.paste-form {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 0.5rem;
+}
+
+.paste-button {
+    font-size: 1rem;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+pre {
+    white-space: break-spaces;
+}
+
+.paste-textarea {
+    flex-grow: 1;
+    padding: 0.5rem;
 }

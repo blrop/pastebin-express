@@ -1,0 +1,4 @@
+CREATE TABLE pastes(
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    text TEXT
+);

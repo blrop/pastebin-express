@@ -1,16 +1,19 @@
 {
   "type": "module",
   "scripts": {
-    "start": "node server.ts",
-    "dev": "nodemon server.ts"
+    "start": "node app/server.ts",
+    "dev": "nodemon app/server.ts",
+    "init": "node init.ts"
   },
   "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "better-sqlite3": "^12.8.0",
     "body-parser": "^2.2.2",
     "express": "^5.2.1",
     "express-handlebars": "^8.0.3"
   },
   "devDependencies": {
-    "@types/express": "^5.0.6"
+    "@types/express": "^5.0.6",
+    "typescript": "^6.0.2"
   }
 }
